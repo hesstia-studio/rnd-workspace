@@ -1,0 +1,37 @@
+# Research: Leaderboard Effects on Player Engagement and Retention
+
+- **Status:** Closed
+- **Type:** litreview
+- **Started:** 2026-12-21
+- **Closed:** 2026-12-21
+- **Researcher:** Claude (acting Senior UI/UX Designer)
+- **Coverage:** Q1–Q8,Q10–Q12 partial · Q9 unanswered (deferred to the staged rollout / A/B test)
+- **Sibling study:** `research/2026-12-21-leaderboard-ui-casual-puzzle-games` (benchmark; how shipped casual puzzle games build leaderboards). The two are reported together.
+
+## Goal
+Establish from published evidence **whether, for whom, and under which design conditions leaderboards change player engagement and retention** in games and gamified apps, and what mechanism explains the effect.
+
+This is **input to a build decision**: the iteration of **Peringkat Juragan** in **Warung Tycoon** (Android, portrait, offline-first roguelite shop tycoon by MoonriseSoft; repo `warung-tycoon-game`, GDD v3.94 §3.7, spec `docs/superpowers/specs/2026-12-18-leaderboard-design.md`). Peringkat Juragan shipped in v0.2.17 (published 2026-12-20) as **one public, all-time Google Play Games board** ranked by total stars then lifetime Tabungan, with rank labels (#1–#3, Top 10/100/1000), a top-50 + around-me list, and visibility only for players signed in to Play Games who share activity publicly. The study judges that topology (scope, time frame, metric, opt-in, label thresholds) against the evidence.
+
+A secondary audience is the user's **casual block-puzzle game** (no build yet; see the closed SEA block-puzzle studies): the synthesis carries a general section on which findings transfer to a casual puzzle game.
+
+Per the workspace mandate, findings must be structural (board topology, the comparison model the player is put into, how competition enters the core loop), not visual tweaks to the Peringkat screen.
+
+## Scope
+- **In:** experimental, quasi-experimental and field studies of leaderboards in games, gamified apps and gamified learning; meta-analyses of gamification elements that separate the leaderboard effect; social comparison and motivation theory as applied to leaderboards; industry evidence (GDC talks, studio/dev blogs, analytics vendors) on leagues, tournaments and rank systems in mobile games, labelled as industry; cultural moderators relevant to Indonesia / SEA. 2008–2026, older foundational theory allowed.
+- **Out:** esports and competitive matchmaking (MMR/Elo design) except as context; UI styling; anti-cheat engineering; fielding any primary research; paid reports (free summaries only).
+
+## Corpus & questions
+- **Provided corpus:** none. All sources to be found.
+- **Prior studies reused (verified claims, not re-gathered):** `research/2026-07-17-certificate-vs-badge-gamification` (leaderboard cultural caution, Zeng et al. 2024 stack effects), `research/2026-12-15-indonesia-casual-mobile-gamer-behavior` (Indonesian casual player context, rating constraints on social features), `research/2026-12-19-sea-puzzle-mobile-game-player-profile` (SEA puzzle player motives).
+- **Research questions:** Q1–Q12 in `PLAN.md`.
+
+## Log
+- 2026-12-21 — research created (type: litreview). Goal set from the user's request ("Leaderboard UI/UX and behavior on video games … do they retain more or engage more or how make it works") and confirmed context: Warung Tycoon first, general overview for the user's puzzle game. The user granted autonomy for every step up to publishing (no review pauses); they review before `/publish-research`.
+- 2026-12-21 · Principal Researcher Mode A plan review: needed revision, 4 must-fixes applied (Q10 set to Partial with PGS-native / own-backend tagging; Q11 metric and Q12 visibility/feedback added; Q7 gap named). PLAN.md approved, user waived the approval pause. Questions now run Q1–Q12.
+- 2026-12-21 · evidence gathered (`/gather-evidence`, deep-research harness, 5 parallel search angles). 80 sources in `sources.md` (72 found, 8 reused from the three prior studies; corpus empty). `evidence.md`: 129 verified claims (8 labelled inference), 48 refuted / weak claims, declared gaps per Q. Coverage: Q5 strong; Q1 strong in education and lab, thin in games; Q3, Q4, Q10, Q12 partial; Q2, Q6, Q7, Q8, Q11 thin; Q9 none (deferred by design). Zeng et al. 2024 element-level figures reused from the certificate study are now contested (prior 0.320 likely the SE column) and quarantined. Next: `/synth-findings`.
+- 2026-12-21 · synthesis written (`/synth-findings` steps 1 to 3, type: litreview). `SYNTHESIS.md`: 7 themes, 7 design implications (F1 to F5 PGS-native, F6 needs own backend and is deferred behind a decision gate, F7 the casual-puzzle transfer set), rollout and measurement plan (no F#), 48 refuted / weak claims reproduced (Zeng et al. 2024 quarantine called out), sources table S1 to S80. Coverage: 1 answered (Q5), 10 partial, 1 unanswered (Q9, deferred by design). Verdict: Go, confidence Low to Med. Principal Researcher QA pass (step 4) not yet run; dispatched separately.
+- 2026-12-21 · Principal Researcher Mode B QA: prose pass (1 em-dash removed); 14 content flags inline in `SYNTHESIS.md` (S59 mis-citation, F2 omits S27, F4 reward currency feeds the ranked counter, F7 missing lever, Q5 confidence, others); `references.md` started (R1 Chen et al. 2010, R2 Agrawal et al. 2023). Verdict: needs the flagged items resolved first; structural leverage present; not blocking `/review-research`.
+- 2026-12-21 · peer review recorded (`/review-research`, litreview). Panel dispatched as chained subagents (Research Skeptic, Domain Expert, Evidence Auditor), moderated by the Principal Researcher (Mode C). Verdicts: 0 Robust, 7 Strengthen (F1 to F7), 0 Unsupported; no Low-Leverage verdict. User waived the approval checkpoint; all actions applied (A0 to A24, 25 actions). All 14 Mode B QA callouts resolved and removed. Key changes: F1 counter = run payouts only and PGS-native only after a cross-reset submission go/no-go test (client "recently submitted" filter, R5); F4 threshold rewards decoupled from ranked Tabungan, informational first (S33 d = −0.28), top-quartile guardrail (R1); S59 narrowed in F1 and F6; F2 confidence Med → Low (S27, R3); rollout at least 10 weeks plus 30-day follow-up, MDE from baseline, holdout from never-exposed players; coverage Q5 Answered → Partial (now 0 answered, 11 partial, 1 unanswered). `references.md` extended with R3 to R5.
+- 2026-12-21 · Combined report written with the sibling benchmark: `LEADERBOARD-REPORT.md` + `LEADERBOARD-REPORT.pdf` (8 pages; answers Q10 as a recommendation: weekly normalised board + target ladder + Night result over the all-time record, PGS-native, with phase-2 cohort league behind a decision gate; low-fidelity flow sketches). Draft for owner review before /close-research and /publish-research. Follow-up flagged: correct the Zeng 2024 figures in `2026-07-17-certificate-vs-badge-gamification` and PATTERNS.md.
+- 2026-12-21 · research closed (`/close-research`). Principal Designer Mode P merged this study's principles (F1 to F7) into `research/PATTERNS.md`, inside the entries harvested from the sibling benchmark (no standalone litreview entries). The Zeng et al. 2024 figure in the league entry stays unchanged and is flagged as quarantined pending a full-table read. Contradictions flagged: league urgency vs the null game study [S27]; collectivist shared-goal framing [S50][S74]; distance to a threshold vs distance to the next player. Coverage: Q1–Q8,Q10–Q12 partial · Q9 unanswered.
