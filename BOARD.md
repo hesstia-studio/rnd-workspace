@@ -9,7 +9,7 @@ and close and projects are created. The source of truth is each study's own
 `README.md` (`Status`, `Started`, `Informed by`, `Design system`). The design half has
 no registry by design — see `.claude/references/design-projects.md`.
 
-_Last updated: 2026-12-21_
+_Last updated: 2026-12-26_
 
 ## Active
 
@@ -26,6 +26,7 @@ Past studies, most recent first.
 
 | Research | Type | Started | Closed | Status |
 |---|---|---|---|---|
+| [Monetization for an Indonesian Tycoon Game (Android)](research/2026-12-26-tycoon-game-monetization-indonesia/) | litreview | 2026-12-26 | 2026-12-26 | Closed — Q1–Q9,Q11 partial · Q10,Q12 unanswered · Go |
 | [Leaderboard Effects on Player Engagement and Retention](research/2026-12-21-leaderboard-effects-on-player-engagement/) | litreview | 2026-12-21 | 2026-12-21 | Closed — Q1–Q8,Q10–Q12 partial · Q9 unanswered · Go (Low to Med) |
 | [Leaderboard UI and Behaviour in Casual Mobile Puzzle Games](research/2026-12-21-leaderboard-ui-casual-puzzle-games/) | benchmark | 2026-12-21 | 2026-12-21 | Closed — Q1 answered · Q2–Q6,Q8 partial · Q7 unanswered · Go |
 | [SEA Puzzle Mobile Game Player Profile](research/2026-12-19-sea-puzzle-mobile-game-player-profile/) | litreview | 2026-12-19 | 2026-12-19 | Closed — Q1–Q8 partial · Q9,Q10 unanswered · Go (D1); No-Go (D2, D3, D4) |
