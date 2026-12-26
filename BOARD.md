@@ -26,6 +26,7 @@ Past studies, most recent first.
 
 | Research | Type | Started | Closed | Status |
 |---|---|---|---|---|
+| [From Closed Test to Public Launch on Google Play](research/2026-12-26-google-play-closed-test-to-launch/) | litreview | 2026-12-26 | 2026-12-26 | Closed — Q5a answered · Q1–Q4,Q5b,Q6–Q11,Q13 partial · Q12 unanswered · Go |
 | [Monetization for an Indonesian Tycoon Game (Android)](research/2026-12-26-tycoon-game-monetization-indonesia/) | litreview | 2026-12-26 | 2026-12-26 | Closed — Q1–Q9,Q11 partial · Q10,Q12 unanswered · Go |
 | [Leaderboard Effects on Player Engagement and Retention](research/2026-12-21-leaderboard-effects-on-player-engagement/) | litreview | 2026-12-21 | 2026-12-21 | Closed — Q1–Q8,Q10–Q12 partial · Q9 unanswered · Go (Low to Med) |
 | [Leaderboard UI and Behaviour in Casual Mobile Puzzle Games](research/2026-12-21-leaderboard-ui-casual-puzzle-games/) | benchmark | 2026-12-21 | 2026-12-21 | Closed — Q1 answered · Q2–Q6,Q8 partial · Q7 unanswered · Go |
