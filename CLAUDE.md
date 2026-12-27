@@ -247,6 +247,7 @@ half too. See **The design half**.
 | Command | What it does |
 |---|---|
 | `/new-research <topic> [--type benchmark\|usability\|litreview]` | Creates a new dated research folder, scaffolds it **for the chosen type** (default `benchmark`), and marks it active. |
+| `/market-research <product or genre> [--platform …] [--no-discord]` | **Default for market research.** Runs a whole market study without stopping: personas, saturation and competitors, taste, monetization, top 3 countries. Builds a `litreview` study, has it independently challenged, and delivers a plain-English PDF, a local web page and a Discord copy. Format and accuracy rules: `.claude/references/market-report.md`. |
 | `/plan-usability` | *(usability studies)* Designs the `test-plan.md` instrument — tasks, moderator script, metrics — then runs a Principal Researcher methodology review before fielding. |
 | `/gather-evidence [folder]` | *(litreview studies)* Runs the `deep-research` harness over the approved `PLAN.md` (research questions + `corpus/`), then writes a verified `evidence.md` (confirmed claims with confidence + `[S#]` IDs; refuted claims quarantined) and `sources.md`. Runs only after the plan gate. |
 | `/synth-findings [--docx] [--visual]` | Reads the active research and writes `SYNTHESIS.md` using the template for its `Type` (feature write-ups for benchmark, severity-ranked findings for usability); add `--docx` for a Word copy in the study's gitignored `docx/` folder, `--visual` for a gitignored `SYNTHESIS.visual.md` with gallery reference images inlined for reading. |
@@ -596,6 +597,10 @@ generalization beyond what the sources support; no fabricated sources or finding
   Both render text/lists/tables, inline bold/italic/code, fenced code blocks,
   blockquotes, and embedded images (`![alt](path)`, resolved relative to the source
   markdown), in a clean grayscale style.
+- **Market reports:** `.claude/scripts/steam_market.py` (Steam store and review data, into
+  the gitignored `corpus/`), `build_report.py` (`REPORT.md` to HTML and PDF through headless
+  Chrome), and `send_report.py` (PDF to the user's Discord; the webhook lives only in the
+  `DISCORD_WEBHOOK_URL` environment variable). Run them with `py -X utf8`.
 - **Stakeholder decks:** built in **Canva** via the Canva MCP tools (load via
   ToolSearch if deferred), used by `/brief-feature`. Free tier only — never pay for
   or upgrade Canva. Local capture PNGs/GIFs may need manual placement in a slide if

@@ -115,6 +115,7 @@ rnd-workspace/
 | Command | Purpose | Output / Artifact |
 |---|---|---|
 | `/new-research <slug> [--type benchmark\|usability\|litreview]` | Create & scaffold a new research study | `research/YYYY-MM-DD-<slug>/` |
+| `/market-research <product or genre>` | Run a full market study (personas, saturation, taste, monetization, top 3 countries) and deliver the report | `REPORT.md`, HTML, PDF & Discord copy |
 | `/plan-usability` | Design usability test instrument & moderator script | `test-plan.md` |
 | `/gather-evidence [folder]` | Run deep-research harness over literature plan | `evidence.md` & `sources.md` |
 | `/synth-findings [--docx] [--visual]` | Synthesize research findings into structured write-ups | `SYNTHESIS.md` |

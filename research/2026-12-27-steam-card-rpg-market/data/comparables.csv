@@ -1,0 +1,26 @@
+app_id,name,group,reviews_all,percent_positive,english_pct,schinese_pct,schinese_positive_pct,english_positive_pct,median_hours_positive,median_hours_negative,negative_sample,negative_refunded
+804010,SteamWorld Quest: Hand of Gilgamech,fixed_campaign,2335,87,58,4,85,85,20.0,6.1,100,5
+3376990,Kabuto Park,fixed_campaign,4918,99,72,6,99,100,3.0,2.1,29,3
+2429050,Fretless - The Wrath of Riffson,fixed_campaign,1566,98,83,2,92,99,8.6,5.4,27,5
+1897650,Dream Tactics,fixed_campaign,737,93,52,26,90,93,29.1,4.6,55,6
+2961460,神树残响（Echoes of the Divine Tree）,fixed_campaign,970,95,0,97,95,100,35.8,7.7,51,4
+1213300,Rebellion GODSOUL: Awakening,fixed_campaign,3097,86,2,96,86,66,9.7,4.5,100,14
+3432480,Shards of Order,fixed_campaign,795,90,55,13,83,89,13.9,4.4,80,15
+3013550,Yu-Gi-Oh! EARLY DAYS COLLECTION,fixed_campaign,563,76,76,2,62,77,13.2,1.7,100,38
+1150640,Yu-Gi-Oh! Legacy of the Duelist : Link Evolution,fixed_campaign,5048,83,60,4,75,84,24.0,12.5,100,7
+1619520,Cross Blitz,fixed_campaign,1741,76,54,35,52,88,15.8,14.6,100,8
+973760,Thronebreaker: The Witcher Tales,fixed_campaign,18099,89,29,36,87,87,30.9,4.3,100,7
+1113570,Voice of Cards: The Isle Dragon Roars,fixed_campaign,1453,80,53,11,79,80,15.6,10.5,100,4
+3124080,Cardaire,fixed_campaign,64,89,92,0,0,88,6.9,6.7,7,1
+4077320,Cardaire: Eternal Aces,fixed_campaign,178,96,89,0,0,96,9.0,4.8,8,1
+3068670,Anode Heart: Layer Null,fixed_campaign,251,92,71,2,100,94,29.3,15.5,20,1
+1982940,HeistGeist,fixed_campaign,158,96,84,0,0,95,15.9,10.4,7,1
+1937720,Kamifuda,fixed_campaign,138,88,89,1,100,86,18.3,9.7,17,2
+1138660,Black Book,fixed_campaign,6864,92,22,13,89,87,25.8,7.4,100,2
+646570,Slay the Spire,roguelike,223358,97,42,38,97,97,24.8,19.7,100,2
+2868840,Slay the Spire 2,roguelike,272692,63,40,47,34,89,24.9,58.5,100,0
+2379780,Balatro,roguelike,203551,98,62,14,97,98,19.9,14.7,100,4
+1102190,Monster Train,roguelike,23049,96,61,22,94,97,23.0,12.9,100,3
+1811990,Wildfrost,roguelike,8938,83,66,18,46,92,33.1,10.3,100,5
+1385380,Across the Obelisk,roguelike,13335,80,73,12,69,81,63.4,23.2,100,2
+601840,Griftlands,roguelike,14552,93,39,46,94,93,18.3,5.7,100,5
