@@ -9,7 +9,7 @@ and close and projects are created. The source of truth is each study's own
 `README.md` (`Status`, `Started`, `Informed by`, `Design system`). The design half has
 no registry by design — see `.claude/references/design-projects.md`.
 
-_Last updated: 2026-12-26_
+_Last updated: 2026-12-27_
 
 ## Active
 
@@ -26,6 +26,7 @@ Past studies, most recent first.
 
 | Research | Type | Started | Closed | Status |
 |---|---|---|---|---|
+| [Steam Market for Single-Player Card RPGs ("Project Duel")](research/2026-12-27-steam-card-rpg-market/) | litreview | 2026-12-27 | 2026-12-27 | Closed — Q3a answered · Q1,Q2,Q3b,Q4a,Q4b,Q5–Q8 partial · Q9 unanswered · Reposition |
 | [From Closed Test to Public Launch on Google Play](research/2026-12-26-google-play-closed-test-to-launch/) | litreview | 2026-12-26 | 2026-12-26 | Closed — Q5a answered · Q1–Q4,Q5b,Q6–Q11,Q13 partial · Q12 unanswered · Go |
 | [Monetization for an Indonesian Tycoon Game (Android)](research/2026-12-26-tycoon-game-monetization-indonesia/) | litreview | 2026-12-26 | 2026-12-26 | Closed — Q1–Q9,Q11 partial · Q10,Q12 unanswered · Go |
 | [Leaderboard Effects on Player Engagement and Retention](research/2026-12-21-leaderboard-effects-on-player-engagement/) | litreview | 2026-12-21 | 2026-12-21 | Closed — Q1–Q8,Q10–Q12 partial · Q9 unanswered · Go (Low to Med) |
