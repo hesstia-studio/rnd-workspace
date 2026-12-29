@@ -1,0 +1,561 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What to build next: sort puzzle, match-3, or something else?</title><style>@page{size:A4;margin:16mm 15mm 17mm}*{box-sizing:border-box}body{font:15px/1.5 "Segoe UI",Arial,sans-serif;color:#191919;max-width:820px;margin:0 auto;padding:28px 20px;background:#fff}
+h1{font-size:28px;line-height:1.2;margin:0 0 4px}h2{font-size:20px;margin:30px 0 8px;border-top:2px solid #191919;padding-top:12px}h3{font-size:16px;margin:20px 0 6px}
+table{border-collapse:collapse;width:100%;margin:10px 0 14px;font-size:13.5px}th,td{border-bottom:1px solid #dcdcdc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f4f5f7;font-weight:600}
+figure{margin:14px 0}figcaption{margin-bottom:8px}svg{width:100%;height:auto;font:12px "Segoe UI",Arial,sans-serif}.note{font-size:12px;color:#666;margin:4px 0}
+.persona{border:1px solid #cfd3d8;border-radius:8px;padding:12px 16px;margin:12px 0}.persona h3{margin:0}.persona table{margin:6px 0 0}.persona th{width:104px;background:none}.persona tr:last-child>*{border:0}.q{font-style:italic;margin:4px 0}
+.tag{font-size:12px;font-weight:600;background:#e6f0fc;color:#0e3d7e;border-radius:10px;padding:2px 9px;margin-left:6px}.c{font-size:11px;color:#1b64be;text-decoration:none}a{color:#1b64be}.src{font-size:11.5px;list-style:none;padding:0}.src li{margin:3px 0;overflow-wrap:anywhere}
+@media print{body{font-size:10.5pt;padding:0;max-width:none}table{font-size:9pt}h2,h3,figcaption{break-after:avoid}tr,figure,.persona{break-inside:avoid}.persona,th,.tag{print-color-adjust:exact;-webkit-print-color-adjust:exact}.src{font-size:8pt}}
+@media(max-width:600px){table{display:block;overflow-x:auto}}</style></head><body><h1>What to build next: sort puzzle, match-3, or something else?</h1>
+<p>Market research report · 29 December 2026 · Desk research for "Project Next" (a codename)</p>
+<h2>The answer</h2>
+<p><strong>Build a small sort puzzle, not a match-3. But don't make another water sort, and don't plan to buy players with ads.</strong> Sort is growing fast and new games still reach its charts. The biggest games buy players with ads, so a very small studio needs a fresh idea, free players, or a publisher.</p>
+<table>
+<thead>
+<tr>
+<th>Your question</th>
+<th>Short answer</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Is the heatmap right?</td>
+<td>Yes about direction: sort and merge up, match-3 down. Don't trust the exact dollars</td>
+<td>High / Low for size</td>
+</tr>
+<tr>
+<td>Sort or match-3?</td>
+<td><strong>Sort.</strong> Of 120 match-3 games released in early 2026, no new one earned $100,000 in a month <a class="c" href="#S8">[S8]</a></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Is another genre better?</td>
+<td><strong>Block puzzle is just as good on paper,</strong> and even 4 points ahead. We chose sort because you already have a casual puzzle in testing</td>
+<td>Low: a tie</td>
+</tr>
+<tr>
+<td>Who is it for?</td>
+<td>Women over 35 who play to relax, but want a real puzzle</td>
+<td>Medium for puzzle, unknown for sort</td>
+</tr>
+<tr>
+<td>How to earn?</td>
+<td>Ads that players choose, a few forced ads, and a $2.99 "no ads" purchase</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Which countries?</td>
+<td>Test in Indonesia. Earn in the <strong>US, UK, then Japan</strong></td>
+<td>Medium / Low for Japan</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Our verdict is "reposition", which means: yes, but change the idea first.</strong> This is a close call, and you should know how close. Before collecting data we set a rule: "go" if a genre is growing, small teams get noticed at least as often as in the middle genre, and the top games don't depend on advertising.</p>
+<ul>
+<li><strong>Read one way, sort is a "go", and the only one.</strong> It is growing, and it passes the second test by one point.</li>
+<li><strong>Read the strict way, no genre is a "go", and block wins on points</strong> (86 against 82). The difference is one game, Match Factory, which our word rule counted as sort.</li>
+</ul>
+<p>We picked sort for reasons outside the rule: a second block-type game would compete with your own, and new block games nearly doubled in a year. <strong>Building nothing new until your current games are launched is also a good choice.</strong> The first step below costs only three weeks.</p>
+<p><strong>Do these three things first:</strong></p>
+<ol>
+<li>Make <strong>three small prototypes in three weeks</strong>, 20 levels each. Ideas are in section 3.</li>
+<li>Show them to 8 people who like puzzles. Keep only the one they continue without being asked.</li>
+<li>Send the best one to a publisher's test programme. Voodoo Academy accepts solo developers and offers $600 for the first three prototypes <a class="c" href="#S24">[S24]</a>.</li>
+</ol>
+<h2>1. What the heatmap says, and what it hides</h2>
+<p>The picture was made by a consultant, Anton Slashcev, with AppMagic data. It isn't an AppMagic report, and it doesn't say which months or stores it covers <a class="c" href="#S5">[S5]</a>. We checked it against other sources.</p>
+<table>
+<thead>
+<tr>
+<th>Genre</th>
+<th>Heatmap</th>
+<th>Other sources</th>
+<th>Our reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sort</td>
+<td>+160%, $814M</td>
+<td>+229% in the first half of 2026 <a class="c" href="#S7">[S7]</a>; +170% in the year to May 2026 <a class="c" href="#S11">[S11]</a></td>
+<td>Really growing</td>
+</tr>
+<tr>
+<td>Merge</td>
+<td>+56%, $2.42B</td>
+<td>+65% in the year to May 2026 <a class="c" href="#S11">[S11]</a></td>
+<td>Growing, but one game takes about a third <a class="c" href="#S6">[S6]</a></td>
+</tr>
+<tr>
+<td>Match-3</td>
+<td>-6%, $3.87B</td>
+<td>-0.4% <a class="c" href="#S8">[S8]</a> and -2% <a class="c" href="#S11">[S11]</a></td>
+<td>Large, flat, and closed to new games</td>
+</tr>
+<tr>
+<td>Block</td>
+<td>not shown</td>
+<td>+46% in the first half of 2026 <a class="c" href="#S7">[S7]</a>; +176% in the year to May 2026 <a class="c" href="#S11">[S11]</a></td>
+<td>Growing as fast as sort in one source, and very crowded</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Three things the picture hides:</strong></p>
+<ul>
+<li><strong>Ads are missing.</strong> It almost certainly counts purchases only. Sort games earn at least as much from ads <a class="c" href="#S12">[S12]</a>, so sort is bigger than it looks.</li>
+<li><strong>Growth isn't the same as a chance for you.</strong> Merge grew by $870M, but merge games need 8 to 12 people for 6 to 9 months before a first test <a class="c" href="#S48">[S48]</a>.</li>
+<li><strong>The whole market is shrinking</strong> (-4%). A growing genre inside a shrinking market can turn quickly.</li>
+</ul>
+<h2>2. Who plays: three personas</h2>
+<p>These people are invented, but built from evidence. <strong>Nobody has published the age or gender of sort players, so we use puzzle players in general.</strong> Names, quotes and lines marked "assumed" are our own.</p>
+<div class="persona"><h3>Linda, 47, Ohio: the Evening Unwinder <span class="tag">main target</span></h3>
+<p class="q">"I want to put something in order before I sleep."</p>
+<table><tr><th>Profile</th><td>About 76% of US puzzle players are women, and about 72% are 35 or older <a class="c" href="#S27">[S27]</a>. <em>Assumed: iPhone, job and family.</em></td></tr>
+<tr><th>Behaviour</th><td>Plays mainly to relax: 84% in one survey, though its sample is unclear <a class="c" href="#S29">[S29]</a>. <em>Assumed: plays on the sofa and in bed.</em></td></tr>
+<tr><th>Spending</th><td>Usually nothing. About 2 in 100 US puzzle players who came from an ad buy something in 30 days <a class="c" href="#S17">[S17]</a>. Might pay $2.99 to remove ads.</td></tr>
+<tr><th>Leaves when</th><td>The game gets dull (45%), or shows too many ads (43%) <a class="c" href="#S30">[S30]</a>.</td></tr></table></div>
+
+<div class="persona"><h3>Dewi, 26, Surabaya: the Gap Filler <span class="tag">your test player</span></h3>
+<p class="q">"Five minutes on the bus. No Wi-Fi needed, please."</p>
+<table><tr><th>Profile</th><td>69% of women in an Indonesian survey prefer puzzle games <a class="c" href="#S47">[S47]</a>. <em>Assumed: mid-price Android phone, limited data.</em></td></tr>
+<tr><th>Behaviour</th><td>Plays to fill free time (82%); only 36% play for the challenge <a class="c" href="#S47">[S47]</a>.</td></tr>
+<tr><th>Spending</th><td>Very rarely. In similar matching games, about 1 in 200 buys within 30 days <a class="c" href="#S17">[S17]</a>. Pays with attention: she watches ads for a reward.</td></tr>
+<tr><th>Leaves when</th><td><em>Assumed: long ads, a large download, or a game that needs internet.</em></td></tr></table></div>
+
+<div class="persona"><h3>Marcus, 38, Manchester: the Level Climber <span class="tag">your likely payer</span></h3>
+<p class="q">"If I lose, it should be my mistake, not the game asking for money."</p>
+<table><tr><th>Profile</th><td><em>Assumed throughout: plays two or three sort games at the same time.</em></td></tr>
+<tr><th>Behaviour</th><td>Wants the right level of challenge, like 46% of puzzle players <a class="c" href="#S30">[S30]</a>.</td></tr>
+<tr><th>Spending</th><td>Buys a continue or coins at a hard level. The $4.99 "continue" offer is a top seller in leading games of this type <a class="c" href="#S35">[S35]</a>.</td></tr>
+<tr><th>Leaves when</th><td>Levels seem impossible without paying. This complaint is common in recent Pixel Flow reviews <a class="c" href="#S3">[S3]</a>.</td></tr></table></div>
+
+<h2>3. How full is the market?</h2>
+<figure><figcaption><b>Games we found on the US App Store, by release year</b></figcaption><svg viewBox="0 0 680 300" role="img" aria-label="Games we found on the US App Store, by release year"><rect x="48" y="6" width="11" height="11" rx="2" fill="#257de0"/><text x="64" y="16" fill="#191919">Sort</text><rect x="114.4" y="6" width="11" height="11" rx="2" fill="#f47230"/><text x="130.4" y="16" fill="#191919">Screw and jam</text><rect x="240.2" y="6" width="11" height="11" rx="2" fill="#00b894"/><text x="256.2" y="16" fill="#191919">Block</text><line x1="48" x2="672" y1="262.0" y2="262.0" stroke="#e4e4e4"/><text x="42" y="266.0" text-anchor="end" fill="#666666">0</text><line x1="48" x2="672" y1="193.5" y2="193.5" stroke="#e4e4e4"/><text x="42" y="197.5" text-anchor="end" fill="#666666">200</text><line x1="48" x2="672" y1="124.9" y2="124.9" stroke="#e4e4e4"/><text x="42" y="128.9" text-anchor="end" fill="#666666">400</text><rect x="98.4" y="247.9" width="24.0" height="14.1" fill="#257de0"/><rect x="98.4" y="241.0" width="24.0" height="4.9" fill="#f47230"/><rect x="98.4" y="227.7" width="24.0" height="11.3" fill="#00b894"/><text x="110.4" y="221.7" text-anchor="middle" fill="#191919" font-weight="600">100</text><text x="110.4" y="279" text-anchor="middle" fill="#666666">2022</text><rect x="223.2" y="240.4" width="24.0" height="21.6" fill="#257de0"/><rect x="223.2" y="220.8" width="24.0" height="17.5" fill="#f47230"/><rect x="223.2" y="204.4" width="24.0" height="14.4" fill="#00b894"/><text x="235.2" y="198.4" text-anchor="middle" fill="#191919" font-weight="600">168</text><text x="235.2" y="279" text-anchor="middle" fill="#666666">2023</text><rect x="348.0" y="224.2" width="24.0" height="37.8" fill="#257de0"/><rect x="348.0" y="148.2" width="24.0" height="74.1" fill="#f47230"/><rect x="348.0" y="132.8" width="24.0" height="13.4" fill="#00b894"/><text x="360.0" y="126.8" text-anchor="middle" fill="#191919" font-weight="600">377</text><text x="360.0" y="279" text-anchor="middle" fill="#666666">2024</text><rect x="472.8" y="216.0" width="24.0" height="46.0" fill="#257de0"/><rect x="472.8" y="156.0" width="24.0" height="58.0" fill="#f47230"/><rect x="472.8" y="134.5" width="24.0" height="19.5" fill="#00b894"/><text x="484.8" y="128.5" text-anchor="middle" fill="#191919" font-weight="600">372</text><text x="484.8" y="279" text-anchor="middle" fill="#666666">2025</text><rect x="597.6" y="167.0" width="24.0" height="95.0" fill="#257de0"/><rect x="597.6" y="108.4" width="24.0" height="56.6" fill="#f47230"/><rect x="597.6" y="70.4" width="24.0" height="36.0" fill="#00b894"/><text x="609.6" y="64.4" text-anchor="middle" fill="#191919" font-weight="600">559</text><text x="609.6" y="279" text-anchor="middle" fill="#666666">2026</text></svg><p class="note">Only games that Apple's search returned for six search terms per genre, so the real numbers are much higher. 2026 is counted to 28 December. Own count <a class="c" href="#S1">[S1]</a>.</p></figure>
+
+<p><strong>It is full, and similar games arrive together.</strong> Tidy Room, a tidy-up game, came out on 18 November. Six weeks later it was the number 1 free puzzle game in the US. Four similar games on the same charts came out between 18 and 25 November <a class="c" href="#S2">[S2]</a>. Pixel Flow is another case: five other games among the ten best earners of its type now use its idea <a class="c" href="#S13">[S13]</a>. AppMagic counted 840 new sort games in half a year, and more than 2,000 new block games <a class="c" href="#S7">[S7]</a>.</p>
+<p><strong>Do small teams get noticed?</strong> We counted games by small publishers from 2024 and 2025, and how many reached 1,000 US ratings.</p>
+<table>
+<thead>
+<tr>
+<th>Genre</th>
+<th>Small-team games</th>
+<th>Got noticed</th>
+<th>Likely range</th>
+<th>Why it isn't the whole story</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Match-3</td>
+<td>31</td>
+<td>32%</td>
+<td>19 to 50%</td>
+<td>Few dare to try, and none of the new ones earn well</td>
+</tr>
+<tr>
+<td>Merge</td>
+<td>52</td>
+<td>31%</td>
+<td>20 to 44%</td>
+<td>Needs a real team</td>
+</tr>
+<tr>
+<td><strong>Sort</strong></td>
+<td>139</td>
+<td><strong>27%</strong></td>
+<td>20 to 35%</td>
+<td>Leaders advertise heavily</td>
+</tr>
+<tr>
+<td>Block</td>
+<td>57</td>
+<td>25%</td>
+<td>15 to 37%</td>
+<td>One game, Block Blast, leads. About 13% of these games may be in the wrong genre</td>
+</tr>
+<tr>
+<td>Tile</td>
+<td>106</td>
+<td>25%</td>
+<td>17 to 34%</td>
+<td>Purchases are falling</td>
+</tr>
+<tr>
+<td>Screw and jam</td>
+<td>259</td>
+<td>21%</td>
+<td>17 to 27%</td>
+<td>Its big games earn less than in 2025</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Read this table with care.</strong></p>
+<ul>
+<li><strong>The ranges overlap, so no genre is clearly easier.</strong> Sort wins on growth, not on this number.</li>
+<li><strong>These rates are too hopeful.</strong> Apple's search shows popular games first, and some "small" publishers have a larger company behind them.</li>
+<li><strong>The typical small sort game has only 58 US ratings.</strong> Among those released in 2026, it has 8 so far.</li>
+<li><strong>The 2026 numbers are lower for everyone,</strong> because these games are new: tile 18%, jam 17%, sort 13%, block 11%. Sort isn't ahead here.</li>
+<li><strong>Noticed doesn't mean profitable.</strong></li>
+</ul>
+<p><strong>Why sort still beats match-3:</strong> 14 of the 18 sort games on the US top-earning puzzle chart came out in 2025 or 2026. For match-3 it is 0 of 17 <a class="c" href="#S2">[S2]</a>. We labelled these games by hand. Other sources draw the line differently: AppMagic counts Block Out as a block game <a class="c" href="#S13">[S13]</a>.</p>
+<h3>Your closest competitors</h3>
+<table>
+<thead>
+<tr>
+<th>Game</th>
+<th>What it is</th>
+<th>US ratings</th>
+<th>Lesson</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pixel Flow</strong> (Aug 2025)</td>
+<td>Sort coloured pigs on a moving belt to clear a picture</td>
+<td>185,000</td>
+<td>Started a new type. <strong>Its studio was bought by Scopely for over $1 billion</strong> <a class="c" href="#S7">[S7]</a>. Purchases still fell 27% in one quarter <a class="c" href="#S13">[S13]</a></td>
+</tr>
+<tr>
+<td><strong>Magic Sort</strong> (2024)</td>
+<td>Water sort with events and bosses</td>
+<td>806,000</td>
+<td>The water sort leader. Ran 2,678 different ads <a class="c" href="#S51">[S51]</a>. Don't fight it directly</td>
+</tr>
+<tr>
+<td><strong>Marble Sort</strong> (Oct 2025)</td>
+<td>Marble sort inspired by old pinball</td>
+<td>82,000</td>
+<td><strong>Made by a two-person studio, with Voodoo as publisher</strong> <a class="c" href="#S25">[S25]</a>. Over $17M in purchases <a class="c" href="#S7">[S7]</a></td>
+</tr>
+<tr>
+<td><strong>Tidy Room</strong> (Nov 2026)</td>
+<td>Put things in the right box</td>
+<td>102,000</td>
+<td>A new theme can climb in six weeks, and it won't be alone</td>
+</tr>
+<tr>
+<td><strong>Water Match</strong> (Sep 2025)</td>
+<td>Water sort with calm, satisfying sounds</td>
+<td>118,000</td>
+<td>A small publisher can still grow with an old idea</td>
+</tr>
+<tr>
+<td><strong>Travel Sort</strong> (Oct 2025)</td>
+<td>Shelf sorting with a holiday theme</td>
+<td>27,000</td>
+<td>Reviewers like the game and complain about its ads</td>
+</tr>
+<tr>
+<td><strong>Goods Challenge</strong> (2024)</td>
+<td>Sort goods on shop shelves</td>
+<td>18,000</td>
+<td>Steady, not a hit</td>
+</tr>
+<tr>
+<td><strong>Fallmatch</strong> (Aug 2026)</td>
+<td>Block puzzle by a solo developer</td>
+<td>not checked</td>
+<td>100 downloads in its first month. Then about $500 of ads brought about 1,600 installs <a class="c" href="#S22">[S22]</a></td>
+</tr>
+</tbody>
+</table>
+<h3>What players complain about</h3>
+<p>We read recent US reviews of six sort-type games. Of 166 reviews with three stars or fewer, 91 mention ads <a class="c" href="#S3">[S3]</a>. The table also uses reviews of Screwdom and Royal Match.</p>
+<table>
+<thead>
+<tr>
+<th>Pain point</th>
+<th>Seen in</th>
+<th>What to do in your game</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>An ad after almost every level</td>
+<td>Block Out, Travel Sort, Tidy Room</td>
+<td>No forced ads in the first 10 levels, then at most one every three levels (our starting guess)</td>
+</tr>
+<tr>
+<td><strong>Buying "no ads" also removes the helpful ads</strong></td>
+<td>Screwdom</td>
+<td>Remove forced ads only. Keep the ads players choose</td>
+</tr>
+<tr>
+<td>Levels that seem impossible without paying</td>
+<td>Pixel Flow, Screwdom</td>
+<td>Let a small program play every level to prove it can be won. Never sell the only solution</td>
+</tr>
+<tr>
+<td>Timers that spoil a calm game</td>
+<td>Block Out</td>
+<td>No timer in the main mode</td>
+</tr>
+<tr>
+<td>The game isn't what the ad showed</td>
+<td>Royal Match</td>
+<td>Show only real gameplay</td>
+</tr>
+</tbody>
+</table>
+<h3>Three prototype ideas</h3>
+<p>These are our design ideas, not findings. Each keeps the easy rule of sort and changes one thing.</p>
+<table>
+<thead>
+<tr>
+<th>Idea</th>
+<th>The new part</th>
+<th>Why try it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A. Pack the stall</strong></td>
+<td>Sort goods into a small shop. <strong>Order matters:</strong> what goes in last comes out first when customers arrive</td>
+<td>Shelf sorting is known, planning for customers is new. You can reuse your studio's art</td>
+</tr>
+<tr>
+<td><strong>B. One-tray tidy</strong></td>
+<td>Tidy a messy room with only one tray in your hand. Finished rooms stay finished</td>
+<td>Uses the tidy-up wave, with a calmer pace. Risk: the wave may end first</td>
+</tr>
+<tr>
+<td><strong>C. Sort with a clue</strong></td>
+<td>Each shelf has a rule to work out, such as "nothing red beside blue"</td>
+<td>Mixes sort with logic. More thinking, fewer copies</td>
+</tr>
+</tbody>
+</table>
+<p><strong>We would start with A.</strong> It is the hardest to copy with a new skin, because the rule itself is different.</p>
+<h2>4. What about other genres?</h2>
+<table>
+<thead>
+<tr>
+<th>Genre</th>
+<th>Our score</th>
+<th>Why not first?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Block puzzle</strong></td>
+<td>86</td>
+<td><strong>Four points above sort, which we count as a tie.</strong> It also stays ahead in most of our re-checks. Not chosen because it would compete with the casual puzzle you already have, and new block games nearly doubled in a year</td>
+</tr>
+<tr>
+<td><strong>Sort</strong></td>
+<td><strong>82</strong></td>
+<td><strong>Our choice</strong></td>
+</tr>
+<tr>
+<td>Screw and jam</td>
+<td>76</td>
+<td>Harder to build, and its leaders are slowing. Bus and parking games are the part still growing</td>
+</tr>
+<tr>
+<td>Logic puzzles (arrows, Queens, sudoku)</td>
+<td>75</td>
+<td>No growth figure that fits the genre. With the best growth score it would reach 87, with the worst 67. See below</td>
+</tr>
+<tr>
+<td>Arcade</td>
+<td>67†</td>
+<td>Purchases up, downloads down 18% <a class="c" href="#S14">[S14]</a></td>
+</tr>
+<tr>
+<td>Tile match</td>
+<td>62</td>
+<td>Good for ads, falling for purchases</td>
+</tr>
+<tr>
+<td>Merge</td>
+<td>58</td>
+<td>Needs a team, a story and weekly events</td>
+</tr>
+<tr>
+<td>Match-3</td>
+<td>39</td>
+<td>A lean version costs $300,000 or more, says one studio that builds them <a class="c" href="#S49">[S49]</a></td>
+</tr>
+<tr>
+<td>Idle RPG, tycoon, farming</td>
+<td>47†, 33†, 27†</td>
+<td>Slower growth, dear players, or too much content</td>
+</tr>
+</tbody>
+</table>
+<p>Scores are out of 100, with weights fixed before we collected data. † These were only checked quickly, on three of the five criteria.</p>
+<p><strong>The logic puzzle trap.</strong> One solo developer earns over $10,000 a month from ads in his puzzle apps, led by the Queens-type game Crowns, and spent nothing on marketing at the start <a class="c" href="#S21">[S21]</a>. But many others now try the same. We found 64 logic games from 2025 and <strong>431 from 2026</strong>. Among small-team games from 2026, only 1 of 92 Queens-type games got noticed, and none of the 65 nonograms or 34 sudokus. <strong>Arrow puzzles are different:</strong> 24 of 136 got noticed (18%), more than sort's 13% for the same year <a class="c" href="#S1">[S1]</a>. For 2024 and 2025, all logic games together reached 24%. If sort fails your test, try an arrow puzzle next. We added this genre after seeing the charts, so treat it as an extra check.</p>
+<h2>5. What do they like?</h2>
+<ul>
+<li><strong>Theme can make players cheaper to win.</strong> One puzzle game changed only the art in its ads and store page. It got 38% more installs per ad view on iPhone, and cost 20% less per install on Android <a class="c" href="#S32">[S32]</a>. This is one agency's own story, but the test is cheap to copy.</li>
+<li><strong>A clear physical feeling sells the game.</strong> Leading games use water, yarn, sand, marbles and goods. We found no proof that one material is best.</li>
+<li><strong>Challenge and calm belong together.</strong> Easier levels for players who were about to leave brought more of them back the next day, in a test with 330,000 players <a class="c" href="#S56">[S56]</a>.</li>
+<li><strong>Sound, story and decoration:</strong> we found no good test for sort games. Don't spend on them before the prototype works.</li>
+<li><strong>AI-made pictures are a risk.</strong> About 4 in 10 US and UK gamers say AI makes them less likely to play <a class="c" href="#S33">[S33]</a>. They weren't asked about puzzle games. Some reviewers do notice it, so check every icon and screenshot by hand.</li>
+</ul>
+<h2>6. How to earn money</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Price</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ads players choose</td>
+<td>free</td>
+<td>A hint, an extra tray, a second chance</td>
+</tr>
+<tr>
+<td>Forced ads between levels</td>
+<td>free</td>
+<td>Few, and never at the start of a level: Google limits this <a class="c" href="#S45">[S45]</a></td>
+</tr>
+<tr>
+<td>Remove forced ads</td>
+<td><strong>$2.99</strong>, about Rp 29,000 in Indonesia</td>
+<td>Same price as a leading water sort game <a class="c" href="#S34">[S34]</a></td>
+</tr>
+<tr>
+<td>Coins</td>
+<td>from $1.99</td>
+<td>Common first price in this genre <a class="c" href="#S35">[S35]</a></td>
+</tr>
+<tr>
+<td>Continue or starter pack</td>
+<td>$4.99</td>
+<td>Add only after players return</td>
+</tr>
+</tbody>
+</table>
+<p>Both stores keep about 15% from a small studio <a class="c" href="#S36">[S36]</a><a class="c" href="#S37">[S37]</a><a class="c" href="#S38">[S38]</a>.</p>
+<h3>Why you can't buy your way in</h3>
+<table>
+<thead>
+<tr>
+<th>For 1,000 Android players</th>
+<th>US or UK</th>
+<th>Indonesia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You might earn from ads</td>
+<td>$200 to $700</td>
+<td>about $30</td>
+</tr>
+<tr>
+<td>You might earn from purchases</td>
+<td>about $80</td>
+<td>about $8</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>about $280 to $780</strong></td>
+<td><strong>about $40</strong></td>
+</tr>
+<tr>
+<td>Cost to buy them with ads</td>
+<td><strong>$3,450 to $4,810</strong></td>
+<td><strong>$260</strong></td>
+</tr>
+</tbody>
+</table>
+<p>This is a rough estimate from advertising companies' figures <a class="c" href="#S17">[S17]</a><a class="c" href="#S18">[S18]</a><a class="c" href="#S19">[S19]</a>. We assume each buyer pays once, $5 in the US or $1.80 in Indonesia. The exact numbers are uncertain, but the gap is so large that the conclusion holds: <strong>every bought player loses money</strong> at this level of income.</p>
+<p>So there are two realistic paths:</p>
+<ol>
+<li><strong>Free players:</strong> short videos, a good store page, and being recommended by the stores. To earn $500 a month, you need about 650 to 1,800 new US or UK players a month, or about 12,500 in Indonesia.</li>
+<li><strong>A publisher:</strong> they pay for the ads and take a share. The odds are low. In China, Voodoo tested 250 prototypes and fully published 6 <a class="c" href="#S25">[S25]</a>. Before you sign, check who owns the game and which costs they take out first.</li>
+</ol>
+<p><strong>Our advice: spend under $500 in cash until real players come back on day 7.</strong> Most solo games earn very little. One maths puzzle reached 25,000 players and made about $120 <a class="c" href="#S22">[S22]</a>.</p>
+<h2>7. Which countries first?</h2>
+<figure><figcaption><b>Country score, out of 100 (blue = our three)</b></figcaption><svg viewBox="0 0 680 292" role="img" aria-label="Country score, out of 100 (blue = our three)"><text x="152" y="19" text-anchor="end" fill="#191919">United States</text><path d="M160 6h466.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-466.0z" fill="#257de0"/><text x="637.0" y="19" fill="#191919" font-weight="600">94</text><text x="152" y="43" text-anchor="end" fill="#191919">United Kingdom</text><path d="M160 30h361.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-361.0z" fill="#257de0"/><text x="532.0" y="43" fill="#191919" font-weight="600">73</text><text x="152" y="67" text-anchor="end" fill="#191919">Japan</text><path d="M160 54h351.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-351.0z" fill="#257de0"/><text x="522.0" y="67" fill="#191919" font-weight="600">71</text><text x="152" y="91" text-anchor="end" fill="#191919">Canada</text><path d="M160 78h326.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-326.0z" fill="#b9bdc3"/><text x="497.0" y="91" fill="#191919" font-weight="600">66</text><text x="152" y="115" text-anchor="end" fill="#191919">South Korea</text><path d="M160 102h316.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-316.0z" fill="#b9bdc3"/><text x="487.0" y="115" fill="#191919" font-weight="600">64</text><text x="152" y="139" text-anchor="end" fill="#191919">Germany</text><path d="M160 126h311.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-311.0z" fill="#b9bdc3"/><text x="482.0" y="139" fill="#191919" font-weight="600">63</text><text x="152" y="163" text-anchor="end" fill="#191919">France</text><path d="M160 150h261.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-261.0z" fill="#b9bdc3"/><text x="432.0" y="163" fill="#191919" font-weight="600">53</text><text x="152" y="187" text-anchor="end" fill="#191919">Indonesia</text><path d="M160 174h236.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-236.0z" fill="#b9bdc3"/><text x="407.0" y="187" fill="#191919" font-weight="600">48</text><text x="152" y="211" text-anchor="end" fill="#191919">Brazil</text><path d="M160 198h211.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-211.0z" fill="#b9bdc3"/><text x="382.0" y="211" fill="#191919" font-weight="600">43</text><text x="152" y="235" text-anchor="end" fill="#191919">Mexico</text><path d="M160 222h206.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-206.0z" fill="#b9bdc3"/><text x="377.0" y="235" fill="#191919" font-weight="600">42</text><text x="152" y="259" text-anchor="end" fill="#191919">Philippines</text><path d="M160 246h151.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-151.0z" fill="#b9bdc3"/><text x="322.0" y="259" fill="#191919" font-weight="600">31</text><text x="152" y="283" text-anchor="end" fill="#191919">Thailand</text><path d="M160 270h141.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-141.0z" fill="#b9bdc3"/><text x="312.0" y="283" fill="#191919" font-weight="600">29</text></svg><p class="note">Weights set before the analysis: demand 35, demand compared with population 15, price and ad income 20, translation 15, access and risk 15. The points are our judgement from <a class="c" href="#S6">[S6]</a><a class="c" href="#S17">[S17]</a><a class="c" href="#S39">[S39]</a><a class="c" href="#S40">[S40]</a><a class="c" href="#S41">[S41]</a><a class="c" href="#S59">[S59]</a>. The US came first in every weighting we tried.</p></figure>
+
+<table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Country</th>
+<th>Why</th>
+<th>What it needs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1</strong></td>
+<td><strong>United States</strong></td>
+<td>Largest puzzle market and best ad income. No translation</td>
+<td>An iPhone version too: Crowns had about four times more iPhone downloads than Android <a class="c" href="#S21">[S21]</a></td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>United Kingdom</strong></td>
+<td>Same English version, strong puzzle growth <a class="c" href="#S59">[S59]</a></td>
+<td>A consent message for ads <a class="c" href="#S44">[S44]</a></td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><strong>Japan</strong></td>
+<td>Very high spending per person <a class="c" href="#S6">[S6]</a></td>
+<td>A careful Japanese version and store page</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Third place is uncertain.</strong> Canada beats Japan if all criteria count equally, and it comes free with the English version. We also didn't check Japan's or Canada's rules in detail. Decide on Japan only after the English version works.</p>
+<p><strong>Indonesia is your laboratory, not your income.</strong> You know the players, and 500 of them cost about $130 through ads. But 1,000 players there may bring only about $40. The Philippines is similar and plays in English. <strong>Brazil can wait:</strong> it now requires a local representative <a class="c" href="#S58">[S58]</a>.</p>
+<p><strong>Rules:</strong> if children may play your game, the US needs parents' permission before you collect their data <a class="c" href="#S42">[S42]</a>. Indonesia's child-safety self-assessment is due on <strong>31 December 2026</strong> <a class="c" href="#S46">[S46]</a>. Check now whether it covers the games you already have.</p>
+<h2>8. Plan to launch</h2>
+<table>
+<thead>
+<tr>
+<th>When</th>
+<th>What</th>
+<th>Continue if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Now</td>
+<td>Finish the launches you already started. The new game gets spare time only</td>
+<td>They no longer need you every day</td>
+</tr>
+<tr>
+<td>January 2027, 3 weeks</td>
+<td>Three plain prototypes without art, 20 levels each</td>
+<td>At least 5 of 8 testers go on past level 20 without being asked</td>
+</tr>
+<tr>
+<td>February</td>
+<td>Best prototype: two themes, short videos, send to two or three publishers</td>
+<td>One theme clearly wins. A "no" from publishers isn't a stop</td>
+</tr>
+<tr>
+<td>March to April</td>
+<td>100 levels, each proven winnable. Small launch in Indonesia and the Philippines, 500 new players</td>
+<td>30% or more return on day 1, and 8% or more on day 7</td>
+</tr>
+<tr>
+<td>May to June</td>
+<td>US and UK, on Android and iPhone</td>
+<td>Reviews of 4.5 or more, and few complaints about ads</td>
+</tr>
+<tr>
+<td>After that</td>
+<td>Japanese version, coins and offers</td>
+<td>The US and UK already earn something</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Stop if fewer than 20% return on day 1 after two rounds of fixes.</strong> These lines are our judgement. For comparison, Indonesian puzzle players who come from ads return at 34% on day 1 and 10% on day 7 <a class="c" href="#S17">[S17]</a>. The middle game in Asia, all genres, gets 17.5% and 2.7% <a class="c" href="#S20">[S20]</a>.</p>
+<h2>How sure are we?</h2>
+<ul>
+<li><strong>Strong:</strong> sort is growing and match-3 isn't; new match-3 games don't earn; buying players costs more than they bring. The chart counts are our own, but from one day in a holiday week.</li>
+<li><strong>Weaker:</strong> the noticed rates, the income per 1,000 players, and the country points. Choosing sort over block is our judgement, not a result.</li>
+<li><strong>Missing:</strong> who plays sort games, how well a normal sort game keeps its players, and what publishers require today. We also don't know what players would pay for <em>your</em> game. Only a test can show that.</li>
+<li>We used iPhone ratings because Google doesn't publish enough for a count like this. For sort games, Android installs followed the same order quite well. But we could match only 22 of the 75 games we tried, and those are the more successful ones <a class="c" href="#S4">[S4]</a>.</li>
+</ul>
+<h2>Sources</h2>
+<p>All checked in December 2026. Some reports were read through a newsletter, and several come from companies that sell advertising. The study's source list says which.</p>
+<ul class="src"><li id="S1"><b>S1</b> App Store count: 3,864 games from 36 search terms, plus publisher lookups. <a href="https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html">https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchA...</a></li><li id="S2"><b>S2</b> App Store puzzle charts, top 100 free and top 100 grossing, 12 countries, 28 Dec 2026. <a href="https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=7012/json">https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=7012/json</a></li><li id="S3"><b>S3</b> App Store reviews: 50 newest US reviews of each game sampled. <a href="https://apps.apple.com/us/app/id6751056652">https://apps.apple.com/us/app/id6751056652</a></li><li id="S4"><b>S4</b> Google Play pages: installs of 88 matched games. <a href="https://play.google.com/store/apps/details?id=com.block.juggle">https://play.google.com/store/apps/details?id=com.block.juggle</a></li><li id="S5"><b>S5</b> The heatmap's original post, by consultant Anton Slashcev. <a href="https://www.gamigion.com/2026-is-one-of-the-worst-years-for-mobile-games-since-the-2022-decline/">https://www.gamigion.com/2026-is-one-of-the-worst-years-for-mobile-games-since-the-2022-decl...</a></li><li id="S6"><b>S6</b> AppMagic: Mobile Market Landscape 2026. <a href="https://appmagic.rocks/files/view/upload/Reports/EN_MobileMarkeLandscape2026.pdf">https://appmagic.rocks/files/view/upload/Reports/EN_MobileMarkeLandscape2026.pdf</a></li><li id="S7"><b>S7</b> AppMagic casual games in H1 2026. <a href="https://gamedevreports.substack.com/p/appmagic-mobile-casual-games-in-h1">https://gamedevreports.substack.com/p/appmagic-mobile-casual-games-in-h1</a></li><li id="S8"><b>S8</b> AppMagic: Casual report H1 2026. <a href="https://appmagic.rocks/research/casual-report-H12026">https://appmagic.rocks/research/casual-report-H12026</a></li><li id="S11"><b>S11</b> Puzzle genres, June 2025 to May 2026. <a href="https://www.gamigion.com/mobile-puzzle-genres-heatmap-2026/">https://www.gamigion.com/mobile-puzzle-genres-heatmap-2026/</a></li><li id="S12"><b>S12</b> AppMagic blog: puzzles in 2026. <a href="https://appmagic.rocks/blog/puzzles-in-2026">https://appmagic.rocks/blog/puzzles-in-2026</a></li><li id="S13"><b>S13</b> Top hybrid-casual puzzles, Q3 2026. <a href="https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-november-ca3">https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-november-ca3</a></li><li id="S14"><b>S14</b> Mobile market 2026 and Q3 ad costs. <a href="https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-2f4">https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-2f4</a></li><li id="S17"><b>S17</b> AppsFlyer: game benchmarks Q3 2026. <a href="https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/">https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/</a></li><li id="S18"><b>S18</b> TopOn: ad income report H1 2025. <a href="https://mores.toponad.com/reports/TopOn%20Global%20Mobile%20Games%20Monetization%20Report%20_%202025%20H1.pdf">https://mores.toponad.com/reports/TopOn%20Global%20Mobile%20Games%20Monetization%20Report%20...</a></li><li id="S19"><b>S19</b> Game Growth Advisor: cost per install. <a href="https://gamegrowthadvisor.com/blog/2026-03-17-user-acquisition-cpi-benchmarks-2026/">https://gamegrowthadvisor.com/blog/2026-03-17-user-acquisition-cpi-benchmarks-2026/</a></li><li id="S20"><b>S20</b> GameAnalytics: 2026 benchmarks. <a href="https://investgame.net/wp-content/uploads/2026/01/2026-01-27-2026-mobile-pc-benchmarks_compressed.pdf">https://investgame.net/wp-content/uploads/2026/01/2026-01-27-2026-mobile-pc-benchmarks_compr...</a></li><li id="S21"><b>S21</b> Google AdMob story: Crowns, a solo-made logic puzzle. <a href="https://www.google.com/ads/publisher/stories/spark_and_spiral_software/">https://www.google.com/ads/publisher/stories/spark_and_spiral_software/</a></li><li id="S22"><b>S22</b> mobilegamer.biz: do solo AI game makers earn money?. <a href="https://mobilegamer.biz/are-the-new-wave-of-solo-ai-game-makers-making-any-money-no-not-really/">https://mobilegamer.biz/are-the-new-wave-of-solo-ai-game-makers-making-any-money-no-not-real...</a></li><li id="S24"><b>S24</b> Voodoo Academy. <a href="https://voodoo.io/academy">https://voodoo.io/academy</a></li><li id="S25"><b>S25</b> Voodoo and small teams; Marble Sort. <a href="https://www.gamigion.com/why-voodoo-still-bets-on-small-teams-even-as-casual-gaming-gets-more-competitive/">https://www.gamigion.com/why-voodoo-still-bets-on-small-teams-even-as-casual-gaming-gets-mor...</a></li><li id="S27"><b>S27</b> Sensor Tower: State of Mobile Gaming 2025. <a href="https://investgame.net/wp-content/uploads/2025/11/sensor_tower__state_of_mobile_gaming_2025__en.pdf">https://investgame.net/wp-content/uploads/2025/11/sensor_tower__state_of_mobile_gaming_2025_...</a></li><li id="S29"><b>S29</b> Mistplay: puzzle game trends. <a href="https://business.mistplay.com/resources/puzzle-game-trends">https://business.mistplay.com/resources/puzzle-game-trends</a></li><li id="S30"><b>S30</b> Google: puzzle games on mobile. <a href="https://gamedevreports.substack.com/p/google-puzzle-games-on-mobile-devices">https://gamedevreports.substack.com/p/google-puzzle-games-on-mobile-devices</a></li><li id="S32"><b>S32</b> AppAgent: new theme for a puzzle game. <a href="https://appagent.com/case-studies/puzzle-adventure/">https://appagent.com/case-studies/puzzle-adventure/</a></li><li id="S33"><b>S33</b> SurveyMonkey: gamers and AI. <a href="https://www.surveymonkey.com/curiosity/ask-the-market-gamers-and-ai/">https://www.surveymonkey.com/curiosity/ask-the-market-gamers-and-ai/</a></li><li id="S34"><b>S34</b> App Store page: Water Sort Puzzle. <a href="https://apps.apple.com/us/app/id1514542157">https://apps.apple.com/us/app/id1514542157</a></li><li id="S35"><b>S35</b> AppMagic: Monetization report 2025. <a href="https://appmagic.rocks/files/img-blog/EN_Monetization_Report_2025.pdf">https://appmagic.rocks/files/img-blog/EN_Monetization_Report_2025.pdf</a></li><li id="S36"><b>S36</b> Google Play: new service fees. <a href="https://support.google.com/googleplay/android-developer/answer/16954621">https://support.google.com/googleplay/android-developer/answer/16954621</a></li><li id="S37"><b>S37</b> Google Play: service fees. <a href="https://support.google.com/googleplay/android-developer/answer/112622">https://support.google.com/googleplay/android-developer/answer/112622</a></li><li id="S38"><b>S38</b> Apple: Small Business Program. <a href="https://developer.apple.com/app-store/small-business-program/">https://developer.apple.com/app-store/small-business-program/</a></li><li id="S39"><b>S39</b> World Bank: population 2025. <a href="https://api.worldbank.org/v2/country/US;GB;CA;DE;FR;JP;KR;BR;MX;ID;PH;TH/indicator/SP.POP.TOTL?format=json&amp;date=2025">https://api.worldbank.org/v2/country/US;GB;CA;DE;FR;JP;KR;BR;MX;ID;PH;TH/indicator/SP.POP.TO...</a></li><li id="S40"><b>S40</b> Tenjin: ad income by country, 2024. <a href="https://tenjin.com/blog/ad-mon-gaming-2024/">https://tenjin.com/blog/ad-mon-gaming-2024/</a></li><li id="S41"><b>S41</b> Tenjin: share of ad income by country, 2026. <a href="https://tenjin.com/blog/ad-mon-gaming-2026/">https://tenjin.com/blog/ad-mon-gaming-2026/</a></li><li id="S42"><b>S42</b> US children's privacy rule (COPPA). <a href="https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm">https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm</a></li><li id="S44"><b>S44</b> AdMob: consent in the EU and UK. <a href="https://support.google.com/admob/answer/13554116">https://support.google.com/admob/answer/13554116</a></li><li id="S45"><b>S45</b> Google Play: rules for disruptive ads. <a href="https://support.google.com/googleplay/android-developer/answer/9857753">https://support.google.com/googleplay/android-developer/answer/9857753</a></li><li id="S46"><b>S46</b> AHP: Indonesia's child-safety rule, deadline. <a href="https://www.ahp.id/indonesia-extends-pp-tunas-self-assessment-deadline-as-implementation-framework-continues-to-evolve/">https://www.ahp.id/indonesia-extends-pp-tunas-self-assessment-deadline-as-implementation-fra...</a></li><li id="S47"><b>S47</b> GoodStats: Jakpat survey of Indonesian gamers, 2025. <a href="https://data.goodstats.id/statistic/7-alasan-publik-ri-gemar-main-game-2025-Whfbm">https://data.goodstats.id/statistic/7-alasan-publik-ri-gemar-main-game-2025-Whfbm</a></li><li id="S48"><b>S48</b> AppMagic: merge games. <a href="https://appmagic.rocks/research/merge-games">https://appmagic.rocks/research/merge-games</a></li><li id="S49"><b>S49</b> Galaxy4Games: cost of a match-3 game. <a href="https://galaxy4games.com/en/knowledgebase/blog/match-3-game-development-complete-guide-for-mobile-games">https://galaxy4games.com/en/knowledgebase/blog/match-3-game-development-complete-guide-for-m...</a></li><li id="S51"><b>S51</b> CreativeScope: Magic Sort ads. <a href="https://www.creativescope.ai/blog/magic-sort-ads-boom">https://www.creativescope.ai/blog/magic-sort-ads-boom</a></li><li id="S56"><b>S56</b> Field experiment on easier levels, 330,000 players. <a href="https://business.columbia.edu/sites/default/files-efs/citation_file_upload/ascarza_netzer_runge_2023-12-04.pdf">https://business.columbia.edu/sites/default/files-efs/citation_file_upload/ascarza_netzer_ru...</a></li><li id="S58"><b>S58</b> Mayer Brown: Brazil's child-safety law. <a href="https://www.mayerbrown.com/en/insights/publications/2026/04/enforcement-of-brazils-eca-digital-introduces-new-obligations-for-companies">https://www.mayerbrown.com/en/insights/publications/2026/04/enforcement-of-brazils-eca-digit...</a></li><li id="S59"><b>S59</b> Sensor Tower: gaming market in H1 2026. <a href="https://gamedevreports.substack.com/p/sensor-tower-the-gaming-market-in">https://gamedevreports.substack.com/p/sensor-tower-the-gaming-market-in</a></li></ul></body></html>
