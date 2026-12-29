@@ -1,0 +1,64 @@
+country,grossing_rank,game,rule_family
+us,12,Jelly Busters: Puzzle Game,other
+us,15,Magic Sort!,tubes
+us,16,Pixel Flow!,belt or flow
+us,17,Colony Flow!,belt or flow
+us,18,Tidy Room!,tidy a room
+us,20,Yarn Loop: Knit Puzzle,belt or flow
+us,21,Block Out! - Color Sort Puzzle,other
+us,32,Food Hunt: Pixel Puzzle,belt or flow
+us,39,Cube Land Puzzle Game,other
+us,50,Yarn Sort - Wool Puzzle,belt or flow
+us,53,Car Sort: Color Puzzle,belt or flow
+us,59,Marble Sort: Ball Color Puzzle,belt or flow
+us,62,Jigsaw Block Sort,other
+us,63,Loop Sort,belt or flow
+us,64,Goods Puzzle: Sort Challenge™,shelves
+us,77,Happy Tidy Room,tidy a room
+us,78,Sort Express!,shelves
+us,82,Goods Puzzle: 3D Sorting Games,shelves
+us,86,Color Slide - Hexa Puzzle,other
+us,93,Tidy Room Buster: Clean Puzzle,tidy a room
+us,97,CarLoop: Block Sort,belt or flow
+gb,10,Jelly Busters: Puzzle Game,other
+gb,17,Block Out! - Color Sort Puzzle,other
+gb,18,Tidy Room!,tidy a room
+gb,21,Pixel Flow!,belt or flow
+gb,24,Colony Flow!,belt or flow
+gb,28,Yarn Loop: Knit Puzzle,belt or flow
+gb,33,Food Hunt: Pixel Puzzle,belt or flow
+gb,36,Magic Sort!,tubes
+gb,43,Cube Land Puzzle Game,other
+gb,52,Yarn Sort - Wool Puzzle,belt or flow
+gb,55,Car Sort: Color Puzzle,belt or flow
+gb,59,Marble Sort: Ball Color Puzzle,belt or flow
+gb,71,Sort Express!,shelves
+gb,72,Jigsaw Block Sort,other
+gb,75,Loop Sort,belt or flow
+gb,77,Goods Puzzle: Sort Challenge™,shelves
+gb,82,Happy Tidy Room,tidy a room
+jp,30,Food Hunt: Pixel Puzzle,belt or flow
+jp,32,Colony Flow!,belt or flow
+jp,37,Tidy Room!,tidy a room
+jp,46,Block Out! - Color Sort Puzzle,other
+jp,50,Magic Sort!,tubes
+jp,54,Pixel Flow!,belt or flow
+jp,58,Jelly Busters: Puzzle Game,other
+jp,71,Cube Land Puzzle Game,other
+jp,75,Marble Sort: Ball Color Puzzle,belt or flow
+jp,82,Yarn Loop: Knit Puzzle,belt or flow
+jp,90,Goods Puzzle: 3D Sorting Games,shelves
+jp,99,Goods Puzzle: Sort Challenge™,shelves
+id,17,Food Hunt: Pixel Puzzle,belt or flow
+id,19,Magic Sort!,tubes
+id,23,Block Out! - Color Sort Puzzle,other
+id,30,Colony Flow!,belt or flow
+id,42,Pixel Flow!,belt or flow
+id,46,Happy Tidy Room,tidy a room
+id,47,Goods Puzzle: Sort Challenge™,shelves
+id,50,Tidy Room!,tidy a room
+id,54,Car Sort: Color Puzzle,belt or flow
+id,60,Cube Land Puzzle Game,other
+id,78,Jigsaw Block Sort,other
+id,83,Tidy Room Buster: Clean Puzzle,tidy a room
+id,89,Marble Sort: Ball Color Puzzle,belt or flow

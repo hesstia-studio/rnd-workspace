@@ -26,6 +26,7 @@ Past studies, most recent first.
 
 | Research | Type | Started | Closed | Status |
 |---|---|---|---|---|
+| [Sort Puzzle Games, a Deep Dive ("Project Next")](research/2026-12-29-sort-puzzle-deep-dive/) | litreview | 2026-12-29 | 2026-12-29 | Closed — Q1–Q8 partial · Q9 unanswered · New material on tube sort first; shop orders: Reposition |
 | [Which Genre for Our Next Mobile Game ("Project Next")](research/2026-12-29-next-mobile-game-genre/) | litreview | 2026-12-29 | 2026-12-29 | Closed — Q1,Q2,Q3a,Q3b,Q4–Q7 partial · Q8 unanswered · Reposition |
 | [Steam Market for Single-Player Card RPGs ("Project Duel")](research/2026-12-27-steam-card-rpg-market/) | litreview | 2026-12-27 | 2026-12-27 | Closed — Q3a answered · Q1,Q2,Q3b,Q4a,Q4b,Q5–Q8 partial · Q9 unanswered · Reposition |
 | [From Closed Test to Public Launch on Google Play](research/2026-12-26-google-play-closed-test-to-launch/) | litreview | 2026-12-26 | 2026-12-26 | Closed — Q5a answered · Q1–Q4,Q5b,Q6–Q11,Q13 partial · Q12 unanswered · Go |

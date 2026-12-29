@@ -1,0 +1,85 @@
+ownership_rule,released,group,noticed,games,percent,low95,high95,median_ratings
+all,24-25,all sort games,37,137,27.0,20.3,35.0,69
+all,24-25,tubes,10,67,14.9,8.3,25.3,12
+all,24-25,shelves,19,49,38.8,26.4,52.8,318
+all,24-25,stack on grid,3,7,42.9,15.8,75.0,600
+all,24-25,moving belt,0,1,0.0,0.0,79.3,0
+all,24-25,tidy or pack,0,4,0.0,0.0,49.0,3
+all,24-25,unravel or take apart,2,3,66.7,20.8,93.9,1959
+all,24-25,load by colour,0,1,0.0,0.0,79.3,394
+all,24-25,other rule,3,5,60.0,23.1,88.2,1004
+all,24-25,"plain material (liquid, ball, goods)",17,99,17.2,11.0,25.8,10
+all,24-25,fresh material,20,38,52.6,37.3,67.5,1014
+all,24-25,"tubes, liquid or ball",4,55,7.3,2.9,17.3,2
+all,24-25,"tubes, other material",6,12,50.0,25.4,74.6,1014
+all,24-25,food material,3,6,50.0,18.8,81.2,1665
+all,26,all sort games,27,208,13.0,9.1,18.2,8
+all,26,tubes,10,92,10.9,6.0,18.9,2
+all,26,shelves,6,36,16.7,7.9,31.9,7
+all,26,stack on grid,0,3,0.0,0.0,56.2,348
+all,26,moving belt,4,19,21.1,8.5,43.3,25
+all,26,tidy or pack,2,22,9.1,2.5,27.8,11
+all,26,unravel or take apart,1,7,14.3,2.6,51.3,189
+all,26,load by colour,2,14,14.3,4.0,39.9,128
+all,26,other rule,2,15,13.3,3.7,37.9,119
+all,26,"plain material (liquid, ball, goods)",9,118,7.6,4.1,13.9,2
+all,26,fresh material,18,90,20.0,13.0,29.4,55
+all,26,"tubes, liquid or ball",7,73,9.6,4.7,18.5,2
+all,26,"tubes, other material",3,19,15.8,5.5,37.6,7
+all,26,food material,4,9,44.4,18.9,73.3,117
+IEC removed (main),24-25,all sort games,35,135,25.9,19.3,33.9,58
+IEC removed (main),24-25,tubes,10,67,14.9,8.3,25.3,12
+IEC removed (main),24-25,shelves,17,47,36.2,24.0,50.5,261
+IEC removed (main),24-25,stack on grid,3,7,42.9,15.8,75.0,600
+IEC removed (main),24-25,moving belt,0,1,0.0,0.0,79.3,0
+IEC removed (main),24-25,tidy or pack,0,4,0.0,0.0,49.0,3
+IEC removed (main),24-25,unravel or take apart,2,3,66.7,20.8,93.9,1959
+IEC removed (main),24-25,load by colour,0,1,0.0,0.0,79.3,394
+IEC removed (main),24-25,other rule,3,5,60.0,23.1,88.2,1004
+IEC removed (main),24-25,"plain material (liquid, ball, goods)",16,98,16.3,10.3,24.9,10
+IEC removed (main),24-25,fresh material,19,37,51.4,35.9,66.6,1004
+IEC removed (main),24-25,"tubes, liquid or ball",4,55,7.3,2.9,17.3,2
+IEC removed (main),24-25,"tubes, other material",6,12,50.0,25.4,74.6,1014
+IEC removed (main),24-25,food material,2,5,40.0,11.8,76.9,485
+IEC removed (main),26,all sort games,26,206,12.6,8.8,17.9,8
+IEC removed (main),26,tubes,9,91,9.9,5.3,17.7,2
+IEC removed (main),26,shelves,6,36,16.7,7.9,31.9,7
+IEC removed (main),26,stack on grid,0,3,0.0,0.0,56.2,348
+IEC removed (main),26,moving belt,4,18,22.2,9.0,45.2,33
+IEC removed (main),26,tidy or pack,2,22,9.1,2.5,27.8,11
+IEC removed (main),26,unravel or take apart,1,7,14.3,2.6,51.3,189
+IEC removed (main),26,load by colour,2,14,14.3,4.0,39.9,128
+IEC removed (main),26,other rule,2,15,13.3,3.7,37.9,119
+IEC removed (main),26,"plain material (liquid, ball, goods)",9,117,7.7,4.1,14.0,2
+IEC removed (main),26,fresh material,17,89,19.1,12.3,28.5,51
+IEC removed (main),26,"tubes, liquid or ball",7,73,9.6,4.7,18.5,2
+IEC removed (main),26,"tubes, other material",2,18,11.1,3.1,32.8,7
+IEC removed (main),26,food material,4,9,44.4,18.9,73.3,117
+IEC and linked group removed,24-25,all sort games,30,130,23.1,16.7,31.0,44
+IEC and linked group removed,24-25,tubes,8,65,12.3,6.4,22.5,6
+IEC and linked group removed,24-25,shelves,15,45,33.3,21.4,47.9,186
+IEC and linked group removed,24-25,stack on grid,3,7,42.9,15.8,75.0,600
+IEC and linked group removed,24-25,moving belt,0,1,0.0,0.0,79.3,0
+IEC and linked group removed,24-25,tidy or pack,0,4,0.0,0.0,49.0,3
+IEC and linked group removed,24-25,unravel or take apart,1,2,50.0,9.5,90.5,1959
+IEC and linked group removed,24-25,load by colour,0,1,0.0,0.0,79.3,394
+IEC and linked group removed,24-25,other rule,3,5,60.0,23.1,88.2,1004
+IEC and linked group removed,24-25,"plain material (liquid, ball, goods)",14,96,14.6,8.9,23.0,6
+IEC and linked group removed,24-25,fresh material,16,34,47.1,31.5,63.3,600
+IEC and linked group removed,24-25,"tubes, liquid or ball",3,54,5.6,1.9,15.1,2
+IEC and linked group removed,24-25,"tubes, other material",5,11,45.5,21.3,72.0,352
+IEC and linked group removed,24-25,food material,2,5,40.0,11.8,76.9,485
+IEC and linked group removed,26,all sort games,24,204,11.8,8.0,16.9,8
+IEC and linked group removed,26,tubes,8,90,8.9,4.6,16.6,2
+IEC and linked group removed,26,shelves,6,36,16.7,7.9,31.9,7
+IEC and linked group removed,26,stack on grid,0,3,0.0,0.0,56.2,348
+IEC and linked group removed,26,moving belt,3,17,17.6,6.2,41.0,25
+IEC and linked group removed,26,tidy or pack,2,22,9.1,2.5,27.8,11
+IEC and linked group removed,26,unravel or take apart,1,7,14.3,2.6,51.3,189
+IEC and linked group removed,26,load by colour,2,14,14.3,4.0,39.9,128
+IEC and linked group removed,26,other rule,2,15,13.3,3.7,37.9,119
+IEC and linked group removed,26,"plain material (liquid, ball, goods)",9,117,7.7,4.1,14.0,2
+IEC and linked group removed,26,fresh material,15,87,17.2,10.7,26.5,41
+IEC and linked group removed,26,"tubes, liquid or ball",7,73,9.6,4.7,18.5,2
+IEC and linked group removed,26,"tubes, other material",1,17,5.9,1.0,27.0,6
+IEC and linked group removed,26,food material,4,9,44.4,18.9,73.3,117
