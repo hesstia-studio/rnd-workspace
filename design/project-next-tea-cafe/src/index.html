@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tea café sort prototype</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+  <header>
+    <div class="modes" role="group" aria-label="Prototype">
+      <button data-mode="sort">1. Plain sort</button>
+      <button data-mode="mix">2. Mix the order</button>
+    </div>
+    <button id="sound" class="icon" aria-pressed="true">Sound on</button>
+  </header>
+  <nav id="levels" aria-label="Levels"></nav>
+  <section id="counter" aria-label="Customers"></section>
+  <p id="msg" role="status" aria-live="polite"></p>
+  <section id="table" aria-label="Cups"></section>
+  <div id="lost" hidden></div>
+  <footer>
+    <button id="undo">Undo</button>
+    <button id="restart">Restart</button>
+    <button id="hint">Hint</button>
+    <button id="extra">+1 cup</button>
+  </footer>
+  <p id="stats"></p>
+  <section id="win" hidden></section>
+</main>
+<script src="rules.js"></script>
+<script src="levels.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -59,4 +59,5 @@ own `README.md`; start one with `/new-design <name>`.
 
 | Project | Status | Started | Informed by | Design system | PRD | Prototype |
 |---|---|---|---|---|---|---|
+| [Project Next: Tea Café Sort](design/project-next-tea-cafe/) | Active | 2026-12-29 | [sort-puzzle-deep-dive](research/2026-12-29-sort-puzzle-deep-dive/) | independent _(game prototype)_ | — | ✓ |
 | [Learner Acquisition &amp; Onboarding](design/onboarding-solve-edu/) | Shipped | 2026-07-21 | [unified-onboarding-synthesis-and-patterns](research/2026-07-20-unified-onboarding-synthesis-and-patterns/) | independent _(settled 2026-07-28; will not migrate)_ | ✓ | ✓ |
