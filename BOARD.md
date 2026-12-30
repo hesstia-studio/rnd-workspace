@@ -18,7 +18,7 @@ The currently active studies (several may run in parallel — one line per study
 
 | Research | Type | Started | Status |
 |---|---|---|---|
-| _No active studies._ | | | |
+| [Mobile Racing Games, and Which of Three Ideas to Build Next ("Project Turbo")](research/2026-12-29-mobile-racing-game-market/) | litreview | 2026-12-29 | Active: report delivered. Racing: Stop. Pick: sort puzzle |
 
 ## Closed &amp; archived
 

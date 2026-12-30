@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaderboard research in 3 slides</title>
+<style>
+:root{--ink:#1d2b28;--soft:#56655f;--line:#cfd8d3;--paper:#fff;--red:#bf3326;--green:#17694f;--tint:#e8f2ed}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#dfe5e2;overflow:hidden;font-family:"Segoe UI",system-ui,sans-serif;color:var(--ink)}
+.slide{position:absolute;left:50%;top:50%;width:1600px;height:900px;padding:84px 100px 70px;background:var(--paper);transform:translate(-50%,-50%) scale(var(--k,1));display:none;flex-direction:column}
+.slide.on{display:flex}
+h1{font-size:58px;line-height:1.14;font-weight:700;letter-spacing:-.015em;max-width:1340px;text-wrap:balance}
+.body{flex:1;display:flex;align-items:center;gap:90px}
+.body>*{flex:1}
+p,li,td,th{font-size:30px;line-height:1.4}
+.src{font-size:20px;line-height:1.4;color:var(--soft);padding-right:260px}
+/* slide 1 */
+.points{list-style:none;padding:0;display:grid;gap:34px}
+.points b{display:block;font-size:34px}
+.points span{color:var(--soft)}
+figcaption{font-size:28px;font-weight:600;margin-bottom:26px}
+.bar{display:grid;grid-template-columns:230px 1fr;align-items:center;gap:20px;font-size:26px;margin-bottom:20px}
+.track{display:flex;align-items:center;gap:16px}
+.track i{height:58px;background:#9fb3ab;border-radius:0 4px 4px 0}
+.track .hi{background:var(--green)}
+.track b{font-size:30px}
+.note{font-size:24px;color:var(--soft);margin-top:26px}
+/* slide 2 */
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:30px 30px 30px 0;border-bottom:2px solid var(--line);vertical-align:top}
+thead th{font-size:26px;color:var(--soft);font-weight:600;padding-top:0;padding-bottom:18px}
+tbody th{width:300px}
+td.us{color:var(--red);font-weight:600;width:510px}
+/* slide 3 */
+.steps{list-style:none;padding:0;display:grid;gap:36px}
+.steps b{display:block;font-size:34px;color:var(--green)}
+.next{background:var(--tint);border-radius:12px;padding:42px 46px;flex:0 0 560px}
+.next h2{font-size:32px;margin-bottom:22px}
+.next ul{padding-left:28px;display:grid;gap:18px}
+.next li{font-size:27px}
+nav{position:fixed;right:24px;bottom:20px;display:flex;align-items:center;gap:8px;font-size:16px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 8px}
+nav button{font:inherit;width:44px;height:36px;border:0;border-radius:5px;background:var(--tint);color:var(--ink);cursor:pointer}
+nav button:hover{background:#cfe3d9}
+nav button:focus-visible{outline:3px solid var(--green)}
+nav button:disabled{opacity:.4;cursor:default}
+@media print{@page{size:1600px 900px;margin:0}html,body{height:auto;overflow:visible;background:#fff}.slide{display:flex;position:relative;left:0;top:0;transform:none;break-after:page}.slide:last-of-type{break-after:auto}nav{display:none}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body>
+
+<section class="slide" aria-label="Slide 1 of 3">
+  <h1>Leaderboards get people to do a bit more. Nobody has proven they bring players back.</h1>
+  <div class="body">
+    <ul class="points">
+      <li><b>Small lift in effort</b><span>Average effect of 0.27 (small) across 9 education studies.</span></li>
+      <li><b>No proof on retention</b><span>We found no peer-reviewed study of day 7 or day 30 return.</span></li>
+      <li><b>Close rivals motivate, crowds don't</b><span>In a lab quiz, people worked faster against 10 rivals than against 100.</span></li>
+    </ul>
+    <figure>
+      <figcaption>Players who replayed, in the one game study we found</figcaption>
+      <div class="bar">No board<div class="track"><i class="hi" style="width:344px"></i><b>8.6%</b></div></div>
+      <div class="bar">All-time top 5<div class="track"><i style="width:292px"></i><b>7.3%</b></div></div>
+      <div class="bar">Players near you<div class="track"><i style="width:224px"></i><b>5.6%</b></div></div>
+      <p class="note">The differences are not statistically significant, so read this as "no benefit shown", not "boards hurt".</p>
+    </figure>
+  </div>
+  <p class="src">Source: literature review, 80 sources (S1, S27, S28). Most evidence comes from education and labs, not games.</p>
+</section>
+
+<section class="slide" aria-label="Slide 2 of 3">
+  <h1>Warung Tycoon's board makes the next rank hard to reach. Other casual games keep it close.</h1>
+  <div class="body">
+    <table>
+      <thead><tr><td></td><th scope="col">Peringkat Juragan today</th><th scope="col">What we saw in other casual games</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Who you face</th><td class="us">Every public player</td><td>Mostly groups of 5 to 100 players, or 10 to 20 teams</td></tr>
+        <tr><th scope="row">When it resets</th><td class="us">Never</td><td>Every event, week or month</td></tr>
+        <tr><th scope="row">What it ranks</th><td class="us">Stars, then lifetime Tabungan, so long-time players stay ahead</td><td>Points earned during that period</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="src">Source: benchmark of 9 platforms, including Royal Match, Toon Blast and Duolingo. Based on documents, not live play. Block Blast! has no leaderboard at all, only a personal best.</p>
+</section>
+
+<section class="slide" aria-label="Slide 3 of 3">
+  <h1>Add a weekly board with targets anyone can reach, then test whether it works.</h1>
+  <div class="body">
+    <ol class="steps">
+      <li><b>Peringkat Minggu Ini</b>Resets every week. The all-time board stays.</li>
+      <li><b>Target Mingguan</b>Small rewards per target, never in Tabungan.</li>
+      <li><b>Show the next step, not just a rank</b>For example: "tinggal 0,3 poin ke #17".</li>
+      <li><b>Bring it into the daily loop</b>Progress after each Night, a result each week.</li>
+    </ol>
+    <aside class="next">
+      <h2>Before we call it a win</h2>
+      <ul>
+        <li>Check that Play Games accepts a lower score after the weekly reset.</li>
+        <li>Check on real data that points are fair across locations.</li>
+        <li>Compare no board, today's board and the weekly board on day 7 and day 30 return.</li>
+      </ul>
+    </aside>
+  </div>
+  <p class="src">Confidence is low to medium until we test it in our own game. Small leagues need our own server, so they wait for phase 2.</p>
+</section>
+
+<nav aria-label="Slides"><button id="prev" aria-label="Previous slide">←</button><span id="n" aria-live="polite"></span><button id="next" aria-label="Next slide">→</button></nav>
+<script>
+const s=[...document.querySelectorAll('.slide')],$=id=>document.getElementById(id);
+let i=0;
+function show(n){i=Math.max(0,Math.min(s.length-1,n));s.forEach((e,j)=>e.classList.toggle('on',j===i));$('n').textContent=(i+1)+' / '+s.length;$('prev').disabled=i===0;$('next').disabled=i===s.length-1;history.replaceState(null,'','#'+(i+1))}
+function fit(){document.documentElement.style.setProperty('--k',Math.min(innerWidth/1600,innerHeight/900))}
+$('prev').onclick=()=>show(i-1);$('next').onclick=()=>show(i+1);
+addEventListener('keydown',e=>{if(e.target.tagName==='BUTTON'&&e.key===' ')return;if(['ArrowRight','PageDown',' '].includes(e.key))show(i+1);if(['ArrowLeft','PageUp'].includes(e.key))show(i-1)});
+addEventListener('hashchange',()=>show((parseInt(location.hash.slice(1))||1)-1));
+addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
+</script>
+</body>
+</html>

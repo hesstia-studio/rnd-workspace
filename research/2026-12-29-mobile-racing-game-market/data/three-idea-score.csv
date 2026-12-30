@@ -1,0 +1,26 @@
+idea,total,room (20),earn without buying players (20),cost (25),fit (15),stands out (10),cheap to test (10)
+sort puzzle,84.0,5,3,5,5,2,4
+card RPG,68.0,3,4,3,3,3,5
+racing,58.0,3,4,2,2,3,4
+
+re-run,sort puzzle,card RPG,racing,winner
+base,84.0,68.0,58.0,sort puzzle
+equal weights,80.0,70.0,60.0,sort puzzle
+without room,80.0,70.0,57.5,sort puzzle
+without earn without buying players,90.0,65.0,52.5,sort puzzle
+without cost,78.7,70.7,64.0,sort puzzle
+without fit,81.2,69.4,61.2,sort puzzle
+without stands out,88.9,68.9,57.8,sort puzzle
+without cheap to test,84.4,64.4,55.6,sort puzzle
+"cost, fit and test merged at 25",79.1,69.8,63.1,sort puzzle
+sort puzzle: cost = 4,79.0,68.0,58.0,sort puzzle
+sort puzzle: cost = 5,84.0,68.0,58.0,sort puzzle
+card RPG: room = 0,84.0,56.0,58.0,sort puzzle
+card RPG: room = 5,84.0,76.0,58.0,sort puzzle
+card RPG: cost = 2,84.0,63.0,58.0,sort puzzle
+card RPG: cost = 4,84.0,73.0,58.0,sort puzzle
+racing: earn without buying players = 3,84.0,68.0,54.0,sort puzzle
+racing: earn without buying players = 5,84.0,68.0,62.0,sort puzzle
+racing: cost = 1,84.0,68.0,53.0,sort puzzle
+racing: cost = 3,84.0,68.0,63.0,sort puzzle
+"worst case for sort: card room 5, card cost 4, sort cost 4",79.0,81.0,58.0,card RPG
