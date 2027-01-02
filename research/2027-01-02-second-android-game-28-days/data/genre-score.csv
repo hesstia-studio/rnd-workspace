@@ -1,0 +1,16 @@
+genre,gate,n,found_100k,market_test,verdict,note,score,scorer1,scorer2,cost,room,income,marketing,market
+block,pass,20,40.0,pass,Go,provisional,84.0,78.0,90.0,5.0,5.0,4.0,2.5,4.0
+sort,pass,30,30.0,pass,Reposition,provisional,81.0,79.0,83.0,5.0,4.0,3.5,3.0,5.0
+arrow,pass,29,31.0,conflict,"Stop or unknown: room test failed, market conflict",provisional,74.0,72.0,76.0,4.0,4.0,4.0,3.5,2.0
+jam,pass,28,50.0,pass,Go,provisional,71.0,67.0,75.0,2.0,5.0,3.5,3.5,4.0
+idle,pass,36,55.6,unknown,Reposition,,65.5,68.0,63.0,2.5,5.0,4.0,2.0,2.0
+tile,pass,25,40.0,conflict,Reposition,provisional,64.5,62.0,67.0,3.5,5.0,3.0,2.0,1.0
+drop,pass,21,9.5,unknown,"Stop or unknown: room test failed, market unknown",,59.0,57.0,61.0,4.0,1.0,3.5,4.0,2.0
+cards,pass,12,41.7,unknown,Reposition (capped),,56.0,56.0,56.0,4.0,2.0,4.0,1.0,3.0
+logic,pass,26,7.7,pass,Reposition,,55.0,55.0,55.0,4.0,1.0,3.5,1.5,5.0
+word,pass,29,17.2,conflict,"Stop or unknown: room test failed, market conflict",,54.0,52.0,56.0,3.0,3.0,3.0,2.5,1.0
+arcade,pass,25,8.0,fail,Stop,,53.0,53.0,53.0,4.0,1.0,3.0,4.0,0.0
+calm,fail,31,45.2,unknown,Stop (gate),provisional,64.5,67.0,62.0,1.5,5.0,3.0,4.0,2.0
+job,fail,36,38.9,conflict,Stop (gate),provisional,60.5,60.0,61.0,0.5,4.0,4.0,4.5,2.0
+horror,fail,24,62.5,unknown,Stop (gate),,57.5,62.0,53.0,0.5,5.0,1.5,5.0,2.0
+quiz,fail,13,0.0,unknown,Stop (gate),,48.0,48.0,48.0,2.0,2.0,3.0,3.0,2.0

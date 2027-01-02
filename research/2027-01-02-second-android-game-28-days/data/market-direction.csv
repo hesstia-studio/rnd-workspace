@@ -1,0 +1,17 @@
+# set 2027-01-02, before the found rates of the nine new genres were opened (those of sort, block, tile, jam, arrow and logic had been seen)
+genre,test,points,figure
+sort,pass,5,Purchases +229% in H1 2026 (AppMagic)
+block,pass,4,Purchases +46% in H1 2026 (AppMagic)
+tile,conflict,1,Match 3D purchases -14.6%; ad-funded pair matching growing
+jam,pass,4,Sort and jam together +128.8% in Q3 2026 (Sensor Tower)
+arrow,conflict,2,Huge in mid-2026; its leaders' monthly downloads fell by half from June to October
+logic,pass,5,Purchases about +270% in 2025 (AppMagic chart)
+word,conflict,1,Installs +2% in 2025 (Adjust); purchases in consistent decline (AppMagic)
+cards,unknown,3,Tabletop downloads +14.1% in 2025 but this includes board games
+idle,unknown,2,No figure found
+drop,unknown,2,No figure found
+arcade,fail,0,Arcade downloads -18% in 2026 (Sensor Tower)
+quiz,unknown,2,No figure found
+job,conflict,2,Simulation downloads -12% (Sensor Tower) but casual simulation growing (AppMagic)
+calm,unknown,2,Hits but no genre total
+horror,unknown,2,No figure found

@@ -1,0 +1,17 @@
+# locked 2027-01-02T16:52, scorer 1, before any Android found rate was opened
+genre,gate,cost,income,marketing,cost_reason,income_reason,marketing_reason
+sort,pass,5,3,3,A playable rule set and level maker already exist,Short levels with breaks and a stuck moment,Pouring and sorting is clear in a clip but looks familiar
+block,pass,5,3,2,The first game's board code can be reused,Long sessions and few breaks,Everyone has seen it
+tile,pass,3,3,2,Layout maker needed and about 40 pictures,Short levels,Familiar
+jam,pass,2,3,3,Hand-tuned levels and physics or traffic logic,Short levels,Clear and a little satisfying
+arrow,pass,4,4,3,One rule; levels can be made backwards so all are solvable; almost no art; no code yet,Many very short levels,Clear in seconds but plain to look at
+logic,pass,4,4,1,Level maker needs a uniqueness check; almost no art,A solo case with income is known from December,Needs an explanation
+word,pass,3,3,2,Word lists must be cleaned in each language,Normal breaks,Clear only to readers of the language
+cards,pass,4,4,1,Known rules; quality comes from polish,Many sessions; older players in richer countries,Nothing new to show
+idle,pass,3,4,2,Balance takes time and about 50 pictures,Reward ads fit naturally,Numbers are hard to show in a clip
+drop,pass,4,3,4,Physics is built in; about 11 pictures,One long run with few breaks,Falling and merging is satisfying to watch
+arcade,pass,4,3,4,One action and generated obstacles,Many breaks but players leave fast,Near misses and fails work in clips
+quiz,fail,2,3,3,Hundreds of hand-made questions or pictures,Normal breaks,People answer in the comments
+job,fail,0,4,5,Needs a 3D world,Reward ads fit,Strong local hook
+calm,fail,2,3,4,New pictures for every room or toy,Normal breaks,Satisfying to watch
+horror,fail,1,2,5,Needs 3D or a lot of staging and sound,One short play,Scares get shared

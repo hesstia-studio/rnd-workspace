@@ -1,0 +1,17 @@
+# scorer 2, blind: saw the anchors and the situation, not scorer 1's numbers or any count. 2027-01-02
+genre,gate,cost,income,marketing
+sort,pass,5,4,3
+block,pass,5,5,3
+tile,pass,4,3,2
+jam,pass,2,4,4
+arrow,pass,4,4,4
+logic,pass,4,3,2
+word,pass,3,3,3
+cards,pass,4,4,1
+idle,pass,2,4,2
+drop,pass,4,4,4
+arcade,pass,4,3,4
+quiz,fail,2,3,3
+job,fail,1,4,4
+calm,fail,1,3,4
+horror,fail,0,1,5

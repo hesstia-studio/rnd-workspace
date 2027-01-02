@@ -9,7 +9,7 @@ and close and projects are created. The source of truth is each study's own
 `README.md` (`Status`, `Started`, `Informed by`, `Design system`). The design half has
 no registry by design — see `.claude/references/design-projects.md`.
 
-_Last updated: 2026-12-29_
+_Last updated: 2027-01-02_
 
 ## Active
 
@@ -26,6 +26,7 @@ Past studies, most recent first.
 
 | Research | Type | Started | Closed | Status |
 |---|---|---|---|---|
+| [A Second Android Game in 28 Days ("Project Sprint")](research/2027-01-02-second-android-game-28-days/) | litreview | 2027-01-02 | 2027-01-02 | Closed — Q1–Q7 partial · Q8 unanswered · Close call; sort puzzle as a small, capped test |
 | [Sort Puzzle Games, a Deep Dive ("Project Next")](research/2026-12-29-sort-puzzle-deep-dive/) | litreview | 2026-12-29 | 2026-12-29 | Closed — Q1–Q8 partial · Q9 unanswered · New material on tube sort first; shop orders: Reposition |
 | [Which Genre for Our Next Mobile Game ("Project Next")](research/2026-12-29-next-mobile-game-genre/) | litreview | 2026-12-29 | 2026-12-29 | Closed — Q1,Q2,Q3a,Q3b,Q4–Q7 partial · Q8 unanswered · Reposition |
 | [Steam Market for Single-Player Card RPGs ("Project Duel")](research/2026-12-27-steam-card-rpg-market/) | litreview | 2026-12-27 | 2026-12-27 | Closed — Q3a answered · Q1,Q2,Q3b,Q4a,Q4b,Q5–Q8 partial · Q9 unanswered · Reposition |

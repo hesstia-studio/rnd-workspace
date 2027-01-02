@@ -1,0 +1,18 @@
+group,n,found_10k,found_100k,pct_100k,lo,hi,median_installs
+ALL person,119,49,22,18.5,12.5,26.4,5013
+ALL company,266,170,107,40.2,34.5,46.2,41206
+sort person,6,0,0,0.0,0.0,39.0,4739
+block person,6,2,0,0.0,0.0,39.0,1624
+tile person,6,4,1,16.7,3.0,56.4,42452
+jam person,3,3,1,33.3,6.1,79.2,32459
+arrow person,7,2,0,0.0,0.0,35.4,35
+logic person,8,2,0,0.0,0.0,32.4,771
+word person,8,1,0,0.0,0.0,32.4,3373
+cards person,1,1,1,100.0,20.7,100.0,179737
+quiz person,5,1,0,0.0,0.0,43.4,1360
+drop person,12,1,1,8.3,1.5,35.4,101
+idle person,8,4,3,37.5,13.7,69.4,20459
+job person,21,11,6,28.6,13.8,50.0,17285
+calm person,9,8,2,22.2,6.3,54.7,34942
+arcade person,7,0,0,0.0,0.0,35.4,40
+horror person,12,9,7,58.3,32.0,80.7,338893
